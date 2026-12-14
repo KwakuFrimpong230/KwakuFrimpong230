@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=1A6FA8&center=true&vCenter=true&width=700&lines=Environemtal+Engineer+%7C+Transportation+Engineer+%7C+AI+Researcher;Deep+Learning+%7C+Computer+Vision;Building+Intelligent+Transport+Systems;For+African+and+Developing+Cities)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=1A6FA8&center=true&vCenter=true&width=700&lines=Environmental+Engineer+%7C+Transportation+Engineer+%7C+AI+Researcher;Deep+Learning+%7C+Computer+Vision;Building+Intelligent+Transport+Systems;For+African+and+Developing+Cities)](https://git.io/typing-svg)
 
 </div>
 
