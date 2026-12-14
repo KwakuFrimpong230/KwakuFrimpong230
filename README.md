@@ -10,31 +10,15 @@
 
 ## 🧭 About Me
  
-🤖 **Professional Certificate in AI & Machine Learning** *(in progress)* — Purdue University / Simplilearn  
+🤖 **Professional Certificate in AI & Machine Learning**  — Purdue University / Simplilearn  
 🌍 **Based in** Kumasi & Cape Coast, Ghana  
-🔬 **Research Focus:** AI-powered vehicle detection · Road safety analytics · Smart mobility for African cities  
-🏗️ **Currently:** Assistant Engineer @ Constromart Africa + Pursuing PhD applications  
+🔬 **Research Interests:** Water Quality Management · Environmental Assessments · Air Quality Monitoring · AI-powered vehicle detection · Road safety analytics · Smart mobility for African cities  
+🏗️ **Currently:** MScA Bioeresource Engineering student at McGill University 
 📫 **Reach me at:** kwakufrimpong230@gmail.com  
-💡 **Fun fact:** I went from designing highways to training neural networks — and I think the two have more in common than most people realize.
-
----
-
-## 🚀 What I'm Working On
-
-- 🚗 **[vehicle-detection-cnn](https://github.com/KwakuFrimpong230/vehicle-detection-cnn)** — Lightweight dual-head CNN for vehicle classification + bounding box regression across 11 vehicle classes · 181K params · 0.73 MB · CPU-only
-- 📊 **[autopilot-safety-analysis](https://github.com/KwakuFrimpong230/autopilot-safety-analysis)** — Data-driven EDA of ADAS & autopilot usage patterns and their impact on road safety using NHTSA crash data
-- 🗺️ Exploring **Graph Neural Networks** for spatial road crash risk prediction
-- 📚 Building toward a **PhD** in AI-integrated Transportation Engineering
 
 ---
 
 ## 🛠️ Tech Stack
-
-### 🤖 AI & Machine Learning
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=OpenCV&logoColor=white)
 
 ### 🐍 Data Science & Analytics
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
